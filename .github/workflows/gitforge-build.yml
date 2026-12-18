@@ -18,11 +18,11 @@ jobs:
           distribution: temurin
           java-version: '17'
 
-      - name: تنزيل Gradle 8.7
+      - name: تنزيل Gradle 8.0
         run: |
-          curl -sSLo /tmp/gradle.zip https://services.gradle.org/distributions/gradle-8.7-bin.zip
+          curl -sSLo /tmp/gradle.zip https://services.gradle.org/distributions/gradle-8.0-bin.zip
           unzip -q /tmp/gradle.zip -d /opt
-          echo "/opt/gradle-8.7/bin" >> $GITHUB_PATH
+          echo "/opt/gradle-8.0/bin" >> $GITHUB_PATH
 
       - name: بناء APK
         run: gradle assembleRelease --no-daemon --stacktrace
