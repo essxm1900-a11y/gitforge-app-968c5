@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">حصن المسلم اليومي</string>
+    <string name="app_tagline">رفيقك اليومي لذكر الله في كل وقت وحين</string>
+    <string name="features_title">المميزات</string>
+    <string name="built_with">تم بناء هذا التطبيق تلقائيًا عبر GitForge</string>
+    <string-array name="features">
+        <item>مكتبة شاملة للأذكار اليومية</item>
+        <item>تنبيهات مخصصة لأوقات الذكر</item>
+        <item>عداد تسبيح رقمي تفاعلي</item>
+        <item>تصميم مريح يدعم الوضع الليلي</item>
+    </string-array>
+</resources>
